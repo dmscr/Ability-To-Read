@@ -16,13 +16,19 @@ Think of it as a mix of cloud backup, a version-history log, and a social worksp
 ### What It's Used For
 
 • Version control & backups: Save code snapshots (commits), work in separate branches, and roll back if something breaks.
+
 • Team collaboration: Review changes with pull requests, discuss ideas, and track bugs or tasks with issues and project boards.
+
 • Open source & portfolios: Host public or private repositories, contribute to community projects, and showcase your work.
+
 • Automation & AI: Run automated builds/tests and deployments (GitHub Actions), spin up cloud workspaces (Codespaces), and use AI coding assistants (GitHub Copilot).
+
 • Hosting docs & sites: Publish documentation, software packages, and basic websites.
 
 ### Key Concepts
 
 • Repository (repo): A project's folder on GitHub containing its files and edit history.
+
 • Branch & commit: A parallel line of work (branch) and a saved checkpoint of edits (commit).
+
 • Pull request: A proposal to merge your changes into a project after review.
