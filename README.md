@@ -9,7 +9,9 @@ Go support [SudoName](https://steamcommunity.com/id/sudo-name):
 
 <hr>
 
-## GitHub is a cloud-based developer platform—owned by Microsoft since 2018—where people store, track changes to, and collaborate on code using Git.
+## GitHub
+<hr>
+GitHub is a cloud-based developer platform—owned by Microsoft since 2018—where people store, track changes to, and collaborate on code using Git.
 Think of it as a mix of cloud backup, a version-history log, and a social workspace for software projects.
 
 ### What It's Used For
